@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HuyVeo"><img src="assets/ben10/profile.svg" alt="HuyVeo · @HuyVeo · AI Scientist · Robot Whisperer · Plumber Agent" width="100%" /></a>
+  <a href="https://github.com/HuyVeo"><img src="assets/ben10/profile.svg" alt="HuyVeo · @HuyVeo · AI Whisperer · Plumber Agent" width="100%" /></a>
 </p>
 
 <p align="center">
