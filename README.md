@@ -16,8 +16,4 @@
   <img src="assets/ben10/skills.svg" alt="Alien DNA Samples · Python, C++, GenAI, LLM, RAG, Agents, Robotics, CV, GANs, MLOps" width="100%" />
 </p>
 
-<p align="center">
-  <img src="assets/ben10/tools.svg" alt="Plumber Tech Arsenal · PyTorch, Claude, LangChain, FastAPI" width="100%" />
-</p>
-
 
