@@ -51,22 +51,11 @@ def update_profile(d, cfg):
 
     svg = re.sub(r'(class="title"[^>]*>)[^<]+', rf'\g<1>{p["name"]}', svg)
     svg = re.sub(r'(class="sub"[^>]*>)[^<]+', rf'\g<1>{p["tagline"]}', svg)
-
-    tag_lines = svg.split('\n')
-    new_lines = []
-    tag_idx = 0
-    tag_values = [
-        p['clearance'].replace('REPOSITORIES: ', f'REPOSITORIES: {d.repo_count} · ').rstrip(' ·'),
-        f'REPOSITORIES: {d.repo_count} · {p["specialization_prefix"]}',
-    ]
-    clearance_line = f'{p["clearance"]}'
-    spec_line = f'REPOSITORIES: {d.repo_count} · {p["specialization_prefix"]}'
-
-    svg = re.sub(r'(y="175">)[^<]+', rf'\1{clearance_line}', svg)
-    svg = re.sub(r'(y="195">)[^<]+', rf'\1{spec_line}', svg)
-    svg = re.sub(r'(y="230">)[^<]+', rf'\g<1>{p["bottom_text"]}', svg)
     svg = re.sub(r'>OMNITRIX DATABASE<', f'>{p["header_1"]}<', svg)
     svg = re.sub(r'>PLUMBER AGENT FILE<', f'>{p["header_2"]}<', svg)
+
+    for i, line_text in enumerate(p.get('lines', [])[:4]):
+        svg = re.sub(rf'(data-line="{i}">)[^<]+', rf'\g<1>{line_text}', svg)
 
     path.write_text(svg, encoding='utf-8')
     print(f'  profile.svg  name={p["name"]} repos={d.repo_count}')
