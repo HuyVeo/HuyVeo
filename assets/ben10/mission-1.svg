@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="170" viewBox="0 0 390 170">
+  <defs>
+    <clipPath id="rc"><rect width="390" height="170" rx="10"/></clipPath>
+    <filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#00CCFF" flood-opacity="0.4"/></filter>
+  </defs>
+  <style>
+    @keyframes pulse { 0%,100% { opacity:0.15 } 50% { opacity:0.35 } }
+    .bg { animation: pulse 4s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#rc)">
+    <rect width="390" height="170" fill="#0a0a0a"/>
+    <!-- circuit bg pattern -->
+    <circle class="bg" cx="320" cy="120" r="80" fill="none" stroke="#00CCFF" stroke-width="0.5"/>
+    <circle class="bg" cx="320" cy="120" r="50" fill="none" stroke="#00CCFF" stroke-width="0.3"/>
+    <circle class="bg" cx="320" cy="120" r="20" fill="none" stroke="#00CCFF" stroke-width="0.5"/>
+    <!-- borders -->
+    <rect x="0" y="0" width="390" height="1.5" fill="#00CCFF" opacity="0.6"/>
+    <rect x="0" y="168.5" width="390" height="1.5" fill="#00CCFF" opacity="0.6"/>
+    <rect x="0" y="0" width="1.5" height="170" fill="#00CCFF" opacity="0.3"/>
+    <rect x="388.5" y="0" width="1.5" height="170" fill="#00CCFF" opacity="0.3"/>
+    <!-- mission badge -->
+    <rect x="12" y="12" width="90" height="20" rx="4" fill="#00CCFF" opacity="0.15" stroke="#00CCFF" stroke-width="0.8"/>
+    <text style="font:bold 9px 'Courier New',monospace; fill:#00CCFF; letter-spacing:1px;" x="20" y="26">MISSION #002</text>
+    <!-- alien tag -->
+    <text style="font:8px 'Courier New',monospace; fill:#00CCFF; opacity:0.5; letter-spacing:1px;" x="115" y="26">ECHO ECHO</text>
+    <!-- content -->
+    <text style="font:bold 20px 'Segoe UI',sans-serif; fill:#00CCFF; filter:url(#glow);" x="15" y="62">TripMateAI</text>
+    <text style="font:13px 'Segoe UI',sans-serif; fill:#e0e0e0; opacity:0.8;" x="15" y="85">AI Travel Companion</text>
+    <text style="font:11px 'Courier New',monospace; fill:#00AA00;" x="15" y="110">Python · AI Travel · Planning</text>
+    <!-- status -->
+    <circle cx="15" cy="145" r="4" fill="#00CCFF" opacity="0.6">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text style="font:9px 'Courier New',monospace; fill:#00AA00;" x="25" y="148">ACTIVE</text>
+  </g>
+</svg>

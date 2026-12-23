@@ -1,9 +1,34 @@
-# Hi there, I'm Huy 👋 
+<!-- Theme: ben10 · Omnitrix Database · HuyVeo -->
+<p align="center">
+  <img src="assets/ben10/banner.gif" alt="Ben 10 · Omnitrix Transformation" width="100%" />
+</p>
 
-🔭 I'm an AI Scientist with a focus on Generative AI, constantly pushing AI's frontiers through my professional projects. Outside my work, I teach algorithms and programming languages like C++, and Python, and I find immense joy in witnessing my students' growth.
+<p align="center">
+  <a href="https://github.com/HuyVeo"><img src="assets/ben10/profile.svg" alt="HuyVeo · @HuyVeo · AI Scientist · Robot Whisperer · Plumber Agent" width="100%" /></a>
+</p>
 
-🌱 As a lifelong learner, I'm always open to expanding my expertise with the latest in technology and science. Beyond work and learning, I enjoy my hobbies, believing in a healthy work-life balance.
+<p align="center">
+  <img src="assets/ben10/stats.svg" alt="49 repos · 141 stars · Python primary · IMTC base" width="100%" />
+</p>
 
-👯 Feel free to reach out for any queries or assistance. Happy coding!
+<p align="center">
+  <img src="assets/ben10/skills.svg" alt="Alien DNA Samples · Python, C++, GenAI, LLM, RAG, Agents, Robotics, CV, GANs, MLOps" width="100%" />
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/HuyVeo/Bestilegal"><img src="assets/ben10/featured.svg" alt="Priority Mission · Bestilegal · AI Agent tư vấn pháp luật Việt Nam" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HuyVeo/TripMateAI"><img src="assets/ben10/mission-1.svg" alt="TripMateAI · AI Travel Companion" width="49%" /></a>
+  <a href="https://github.com/HuyVeo/SEM_GAN"><img src="assets/ben10/mission-2.svg" alt="SEM_GAN · GAN Research" width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HuyVeo/Bebong_jr"><img src="assets/ben10/mission-3.svg" alt="Bebong_jr · Robotics Controller" width="49%" /></a>
+  <a href="https://github.com/HuyVeo/virtual-arm-kinematics"><img src="assets/ben10/mission-4.svg" alt="virtual-arm-kinematics · MuJoCo Simulation" width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HuyVeo?tab=overview#year-list-container"><img src="assets/ben10/contrib.svg" alt="Bellwood Activity Monitor · 49 repos · Contribution Timeline" width="100%" /></a>
+</p>
