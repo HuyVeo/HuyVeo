@@ -21,17 +21,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate Naruto theme
-        run: python3 scripts/profile_naruto.py
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Generate Ben10 theme
+        run: python3 scripts/profile_ben10.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
-
-      # - name: Generate Ben10 theme
-      #   run: python3 scripts/profile_ben10.py
-      #   env:
-      #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      #     PROFILE_USER: ${{ github.repository_owner }}
 
       - name: Sync README from the active theme
         run: python3 scripts/use_theme.py
@@ -40,8 +37,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/naruto themes/naruto/README.md
-          git add assets/ben10 themes/ben10 || true
+          git add assets/ben10 themes/ben10
           git add README.md themes/ACTIVE
           if ! git diff --cached --quiet; then
             git commit -m "chore: update profile themes"

@@ -1,0 +1,17 @@
+# ====== Ben10 Profile Config ======
+# Sửa nội dung ở đây, script sẽ tự cập nhật vào SVG
+
+profile:
+  name: HuyVeo
+  tagline: "@HuyVeo · AI Whisperer"
+  clearance: "AI ENGINEER PASSIONATE ABOUT BUILDING INTELLIGENT SYSTEMS"
+  bottom_text: "▸ FOCUSED ON AGENTIC AI, LLMS, MACHINE LEARNING, AND COMPUTER VISION."
+  bottom_text: "▸ EXPLORING EDGE AI, ROBOTICS, AND PHYSICAL AI"
+  bottom_text: "INTERESTED IN DEVELOPING AUTONOMOUS AGENTS AND REAL-WORLD AI APPLICATIONS."
+  bottom_text: "▸ BUILDING INTELLIGENCE. CONNECTING AI TO THE PHYSICAL WORLD."
+
+  header_1: "OMNITRIX DATABASE"
+  header_2: "PLUMBER AGENT FILE"
+
+stats:
+  hq_base: IMTC
