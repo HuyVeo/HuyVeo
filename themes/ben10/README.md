@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ben10/stats.svg" alt="49 repos · 19 stars · Python primary · IMTC base" width="100%" />
+  <img src="assets/ben10/stats.svg" alt="50 repos · 19 stars · Python primary · IMTC base" width="100%" />
 </p>
 
 <p align="center">
@@ -34,5 +34,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HuyVeo?tab=overview#year-list-container"><img src="assets/ben10/contrib.svg" alt="Bellwood Activity Monitor · 49 repos · Contribution Timeline" width="100%" /></a>
+  <a href="https://github.com/HuyVeo?tab=overview#year-list-container"><img src="assets/ben10/contrib.svg" alt="Bellwood Activity Monitor · 50 repos · Contribution Timeline" width="100%" /></a>
 </p>

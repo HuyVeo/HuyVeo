@@ -26,7 +26,7 @@
     <g transform="translate(30,55)">
       <rect width="160" height="80" rx="8" fill="#0a1a0a" stroke="#00FF00" stroke-width="1" opacity="0.6"/>
       <text style="font:9px 'Courier New',monospace; fill:#00AA00; letter-spacing:1px;" x="15" y="22">REPOSITORIES</text>
-      <text style="font:bold 36px 'Segoe UI',sans-serif; fill:#00FF00; filter:url(#glow);" x="15" y="62">49</text>
+      <text style="font:bold 36px 'Segoe UI',sans-serif; fill:#00FF00; filter:url(#glow);" x="15" y="62">50</text>
     </g>
     <g transform="translate(210,55)">
       <rect width="160" height="80" rx="8" fill="#0a1a0a" stroke="#00FF00" stroke-width="1" opacity="0.6"/>
@@ -47,16 +47,16 @@
     <g transform="translate(410,55)">
       <text style="font:9px 'Courier New',monospace; fill:#00AA00; letter-spacing:1px;" x="0" y="0">LANGUAGE COMPOSITION</text>
       <rect x="0" y="10" width="200" height="10" rx="3" fill="#112211"/>
-      <rect x="0" y="10" width="96" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
+      <rect x="0" y="10" width="92" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
       <text style="font:9px 'Courier New',monospace; fill:#e0e0e0;" x="210" y="19">Python 60%</text>
       <rect x="0" y="28" width="200" height="10" rx="3" fill="#112211"/>
-      <rect x="0" y="28" width="96" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
+      <rect x="0" y="28" width="92" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
       <text style="font:9px 'Courier New',monospace; fill:#e0e0e0;" x="210" y="37">C++ 20%</text>
       <rect x="0" y="46" width="200" height="10" rx="3" fill="#112211"/>
-      <rect x="0" y="46" width="96" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
+      <rect x="0" y="46" width="92" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
       <text style="font:9px 'Courier New',monospace; fill:#e0e0e0;" x="210" y="55">Jupyter 10%</text>
       <rect x="0" y="64" width="200" height="10" rx="3" fill="#112211"/>
-      <rect x="0" y="64" width="96" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
+      <rect x="0" y="64" width="92" height="10" rx="3" fill="#00FF00" opacity="0.7"/>
       <text style="font:9px 'Courier New',monospace; fill:#e0e0e0;" x="210" y="73">Other 10%</text>
     </g>
   </g>
